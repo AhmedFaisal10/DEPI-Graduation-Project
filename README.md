@@ -1,13 +1,5 @@
 # 📈 Financial Market Data Pipeline
 
-> An end-to-end automated ETL pipeline that collects, processes, and visualizes financial market data from public APIs — built with Python, SQLite, and Streamlit.
-
-![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-Database-lightgrey?logo=sqlite)
-![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red?logo=streamlit)
-![Pytest](https://img.shields.io/badge/Tests-26%2F26%20Passing-brightgreen?logo=pytest)
-![Status](https://img.shields.io/badge/Pipeline-Automated%20Daily-success)
-
 ---
 
 ## 🎯 What This Project Does
@@ -291,22 +283,6 @@ HISTORY_DAYS=90
 - [ ] REST API layer with FastAPI
 - [ ] Docker containerization
 - [ ] Expand to 50+ stocks
-
----
-
-## 👤 Author
-
-**Ahmed Naser Faisal**
-- 🎓 Computer & Systems Engineering Graduate
-- 💼 Data Analyst → aspiring Data Engineer
-- 🔗 [LinkedIn](https://linkedin.com/in/your-profile)
-- 🐙 [GitHub](https://github.com/your-username)
-
----
-
-## 📄 License
-
-MIT License — free to use and modify.
 
 ---
 
